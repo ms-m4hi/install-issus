@@ -30,6 +30,14 @@ chmod +x /usr/local/bin/udp2raw
 
 udp2raw --help
 
+```
+git clone https://github.com/MikeWang000000/udp2raw.git
+   67  cd udp2raw
+   68  make
+   69  ls udp2raw
+   70  scp udp2raw root@212.16.86.99:/usr/local/bin/
+````
+
 
 اگر help اومد → تموم ✅
 
